@@ -1,0 +1,25 @@
+# data and large artifacts
+/data/
+/results/
+/models/
+/paper/
+/.tmp/
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# model checkpoints and arrays
+*.pt
+*.pth
+*.npy
+*.npz
+*.zip
+
+# secrets and local files
+.env
+.env.*
+*.local

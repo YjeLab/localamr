@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+matplotlib
+statsmodels
+xgboost
+rdkit
+Pillow
+
+# optional (figure/diagram or Windows-only scripts)
+# PyMuPDF
+# lxml
+# python-pptx
+# pywin32
